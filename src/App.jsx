@@ -498,12 +498,6 @@ export default function App() {
             </div>
           </section>
         </main>
-
-        <footer className="credit">
-          <a className="creditLink" href="https://instagram.com/berkindev" target="_blank" rel="noreferrer">
-            Coded by @berkindev
-          </a>
-        </footer>
       </div>
     </div>
   );
